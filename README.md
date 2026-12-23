@@ -2,7 +2,7 @@
 
 [![PyPI version](https://badge.fury.io/py/imgopt-cli.svg)](https://badge.fury.io/py/imgopt-cli)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
-[![Python Versions](https://img.shields.io/pypi/pyversions/imgopt-cli.svg)](https://pypi.org/project/imgopt-cli/)
+[![python: 3](https://img.shields.io/pypi/pyversions/imgopt-cli.svg)](https://pypi.org/project/imgopt-cli/)
 
 **The Intelligent WebP Converter for Modern Web Development.**
 
